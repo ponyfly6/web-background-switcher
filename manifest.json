@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "网页背景颜色切换器",
+    "version": "1.0",
+    "description": "我的第一个浏览器插件，可以改变网页背景颜色。",
+    "icons": {
+        "16": "images/icon16.png",
+        "48": "images/icon48.png",
+        "128": "images/icon128.png"
+    },
+    "action": {
+        "default_icon": "images/icon16.png",
+        "default_title": "背景颜色切换器",
+        "default_popup": "popup.html"
+    },
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage"
+    ]
+}
